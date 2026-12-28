@@ -1,6 +1,6 @@
-# outreach-agent
+# floit-sales-agent
 
-A small B2B cold email agent that is careful about when not to send. Python, PostgreSQL and the Gmail API (SMTP also works). Built with Claude Code.
+A small B2B sales agent for cold email that is careful about when not to send. Python, PostgreSQL and the Gmail API (SMTP also works). Built with Claude Code.
 
 ## What it does
 
